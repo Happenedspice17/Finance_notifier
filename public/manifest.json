@@ -1,0 +1,18 @@
+{
+  "name": "PriceAlert - Stock Tracker",
+  "short_name": "PriceAlert",
+  "description": "Smart Stock and ETF Price Alerts",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2533/2533804.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "orientation": "portrait"
+}
