@@ -1,6 +1,6 @@
 # Reglas para Claude
 
-Español de México, directo y corto.
+Respuestas a Charles: español de México, directas y cortas. README y docs: completos y profesionales, para quien los lea.
 
 ## Qué es
 PriceAlert: PWA React 18 + Vite 5 de alertas de precio de acciones/ETFs (Finnhub o precios simulados), con notificaciones del navegador y alertas en `localStorage`. Prototipo de mar 2026. `gh-pages` es solo el build publicado. La llave de Finnhub se lee de `VITE_FINNHUB_KEY` (`.env.local`, ignorado); nunca la escribas en el código: el repo es público.
