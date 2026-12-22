@@ -1,6 +1,6 @@
 // Finnhub API Service
 // Sign up at https://finnhub.io/ for a free API key
-const FINNHUB_KEY = ''; // User can add their key here
+const FINNHUB_KEY = import.meta.env.VITE_FINNHUB_KEY || ''; // va en .env.local (no se sube)
 
 /**
  * Fetch current price for a symbol
